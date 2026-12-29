@@ -1,0 +1,16 @@
+features,set,f1,recall,false_alarm,auc,recall@5%FA
+all_features (42),validation,0.935,0.947,0.075,0.987,0.909
+all_features (42),test_A,0.899,0.984,0.252,0.984,0.914
+all_features (42),test_B,0.895,0.984,0.264,0.984,0.914
+no_ttl (39),validation,0.934,0.948,0.077,0.987,0.908
+no_ttl (39),test_A,0.894,0.978,0.258,0.981,0.907
+no_ttl (39),test_B,0.891,0.977,0.266,0.981,0.906
+no_ct (32),validation,0.919,0.945,0.106,0.982,0.87
+no_ct (32),test_A,0.893,0.977,0.259,0.982,0.91
+no_ct (32),test_B,0.892,0.979,0.265,0.982,0.907
+no_ttl_no_ct (30),validation,0.919,0.945,0.105,0.982,0.868
+no_ttl_no_ct (30),test_A,0.894,0.977,0.256,0.981,0.907
+no_ttl_no_ct (30),test_B,0.892,0.977,0.263,0.981,0.905
+behavioral_only (26),validation,0.921,0.946,0.102,0.982,0.871
+behavioral_only (26),test_A,0.892,0.976,0.258,0.981,0.908
+behavioral_only (26),test_B,0.891,0.977,0.265,0.981,0.905

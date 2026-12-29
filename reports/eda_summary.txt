@@ -1,0 +1,57 @@
+class share:
+               normal  attack
+train (dedup)   0.513   0.487
+test            0.449   0.551
+
+top |spearman| with label:
+dload          -0.547
+ct_dst_ltm     -0.403
+ct_srv_dst     -0.389
+dmean          -0.363
+ct_src_ltm     -0.326
+ct_srv_src     -0.318
+rate           -0.269
+sload          -0.242
+sjit            0.284
+dinpkt          0.306
+synack          0.368
+tcprtt          0.373
+ackdat          0.390
+dttl            0.409
+ct_state_ttl    0.679
+sttl            0.700
+
+top features for label:
+num__sttl                        0.730
+num__swin                        0.078
+cat__service_dns                 0.037
+num__ct_state_ttl                0.030
+num__ct_srv_dst                  0.016
+cat__service_http                0.009
+skewed__trans_depth              0.008
+skewed__ct_dst_sport_ltm         0.007
+cat__proto_infrequent_sklearn    0.006
+skewed__sloss                    0.006
+skewed__dbytes                   0.005
+cat__state_CON                   0.005
+num__dmean                       0.005
+cat__state_infrequent_sklearn    0.004
+num__ct_dst_src_ltm              0.004
+
+adversarial AUC (0.5 = no shift, 1.0 = totally different): 0.874
+features that reveal 'test':
+num__ct_dst_sport_ltm      0.141
+num__ct_state_ttl          0.102
+cat__proto_udp             0.099
+num__sttl                  0.036
+skewed__dbytes             0.032
+num__ct_dst_src_ltm        0.025
+skewed__sinpkt             0.024
+skewed__dloss              0.023
+cat__service_-             0.023
+num__dmean                 0.022
+cat__service_ssh           0.022
+skewed__ackdat             0.020
+num__ct_srv_dst            0.020
+skewed__is_sm_ips_ports    0.020
+cat__service_ftp-data      0.018
